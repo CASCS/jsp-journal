@@ -16,7 +16,7 @@ authors:
 doi: 10.5281/zenodo.23319268
 ark: ark:/57464/jsp/v2.i1/0001
 legacy_doi: 10.21428/6404b16e.2ce996b2
-pdf_url: https://zenodo.org/records/23319268/files/Smoak%20(2023)%20-%20Randomized%20Trial%20Comparing%20Barbell%20and%20Dumbbell%20Bench%20Press%20on%20Maximal%20Strength%20and%20Power%20Output.pdf?download=1
+pdf_url: /uploads/smoak-2023-randomized-trial-comparing-barbell-and-dumbbell-bench-press-on-maximal-strength-and-power-output.pdf
 pdf_size: 564.0 kB
 license: CC BY 4.0
 language: en
