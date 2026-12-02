@@ -1,0 +1,7 @@
+{{- /* Full web address of an article PDF. Accepts a Zenodo URL (https://...) or a file uploaded to this site (/uploads/x.pdf or static/uploads/x.pdf). */ -}}
+{{- $u := trim (string .) " " }}
+{{- if not (hasPrefix $u "http") }}
+  {{- $u = $u | strings.TrimPrefix "static/" | strings.TrimPrefix "/static/" | strings.TrimPrefix "/" }}
+  {{- $u = printf "/%s" $u | absURL }}
+{{- end }}
+{{- return $u -}}

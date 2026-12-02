@@ -25,7 +25,7 @@
 <meta name="citation_doi" content="{{ . }}">
 {{- end }}
 {{- with .Params.pdf_url }}
-<meta name="citation_pdf_url" content="{{ . }}">
+<meta name="citation_pdf_url" content="{{ partial "pdf-url.html" . }}">
 {{- end }}
 <meta name="citation_abstract_html_url" content="{{ .Permalink }}">
 {{- with .Params.language }}
@@ -68,5 +68,5 @@
 {{- with .Params.language }}{{ $ld = merge $ld (dict "inLanguage" .) }}{{ end }}
 {{- with .Params.keywords }}{{ $ld = merge $ld (dict "keywords" .) }}{{ end }}
 {{- with (partial "article-ids.html" .).doi }}{{ $ld = merge $ld (dict "sameAs" (printf "https://doi.org/%s" .)) }}{{ end }}
-{{- with .Params.pdf_url }}{{ $ld = merge $ld (dict "encoding" (dict "@type" "MediaObject" "contentUrl" . "encodingFormat" "application/pdf")) }}{{ end }}
+{{- with .Params.pdf_url }}{{ $ld = merge $ld (dict "encoding" (dict "@type" "MediaObject" "contentUrl" (partial "pdf-url.html" .) "encodingFormat" "application/pdf")) }}{{ end }}
 <script type="application/ld+json">{{ $ld | jsonify | safeJS }}</script>
