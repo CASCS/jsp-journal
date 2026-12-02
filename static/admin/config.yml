@@ -129,11 +129,11 @@ collections:
           required: false,
         }
       - {
-          label: URL del PDF en Zenodo,
+          label: PDF del artículo,
           name: pdf_url,
-          widget: string,
+          widget: file,
           required: false,
-          hint: "Enlace directo al archivo, el que termina en .pdf",
+          hint: "Sube el PDF con el botón, o pega un enlace de Zenodo con 'Insertar desde URL'.",
         }
       - {
           label: Tamaño del PDF,
