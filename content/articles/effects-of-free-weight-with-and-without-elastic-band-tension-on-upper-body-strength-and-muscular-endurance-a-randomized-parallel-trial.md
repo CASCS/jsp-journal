@@ -16,7 +16,7 @@ authors:
 doi: 10.5281/zenodo.6992436
 ark: ark:/57464/jsp/v1.i1/0003
 legacy_doi: 10.21428/6404b16e.0b7e2b05
-pdf_url: https://zenodo.org/records/6992436/files/Smoak%20(2022)%20-%20Effects%20of%20Free-weight%20with%20and%20without%20Elastic%20Band%20Tension%20on%20Upper-Body%20Strength%20and%20Muscular%20Endurance.pdf?download=1
+pdf_url: /uploads/smoak-2022-effects-of-free-weight-with-and-without-elastic-band-tension-on-upper-body-strength-and-muscular-endurance.pdf
 pdf_size: "671.8 kB\t"
 license: CC BY 4.0
 language: en
